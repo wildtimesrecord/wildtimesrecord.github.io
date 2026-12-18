@@ -1,7 +1,7 @@
 @font-face{font-family:"Archivo";src:url(font/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{
   --blanc:#FFFFFF; --encre:#121212; --gris:#6E6E6E; --filet:#E4E4E4;
-  --mix:#2438E8; --sd:#E0338A; --mus:#F2B705; --vo:#14936A;
+  --mix:#2438E8; --sd:#E0338A; --mus:#F2B705; --vo:#14936A; --sync:#7A3CE0;
   --f:"Archivo","Helvetica Neue",Arial,sans-serif;
   color-scheme:light;
 }
