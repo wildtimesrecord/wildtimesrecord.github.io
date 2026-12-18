@@ -62,7 +62,7 @@ header nav a:hover{border-bottom-color:var(--encre)}
 .badge svg{display:block;width:100%;height:100%;overflow:visible;animation:tourne 16s linear infinite;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1px #fff)}
 @keyframes tourne{to{transform:rotate(360deg)}}
 
-.rubriques{background:var(--encre);color:var(--blanc);padding-top:clamp(60px,10vh,110px);padding-bottom:clamp(60px,10vh,110px)}
+.rubriques{background:var(--encre);color:var(--blanc);padding-top:clamp(24px,4vh,44px);padding-bottom:clamp(24px,4vh,44px)}
 .rubriques h2{font-weight:800;font-stretch:115%;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.02em;margin-bottom:28px}
 .rub{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:baseline;border-top:1px solid #333;padding:14px 0}
 .rub:last-child{border-bottom:1px solid #333}
