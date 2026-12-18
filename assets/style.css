@@ -85,9 +85,11 @@ header nav a:hover{border-bottom-color:var(--encre)}
 .wt h2{font-size:clamp(26px,2.8vw,40px);margin-bottom:18px}
 
 footer{border-top:1px solid var(--filet);padding-top:48px;padding-bottom:72px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-footer .m{grid-column:1 / -1;font-weight:800;font-stretch:125%;font-size:clamp(15px,4.2vw,76px);overflow-wrap:anywhere;letter-spacing:-.035em;line-height:1}
-footer .m a{display:inline-flex;align-items:center;gap:.32em}
-footer .m .ico{width:.8em;height:.8em;flex:none}
+footer .m{grid-column:1 / -1;font-weight:800;font-stretch:125%;font-size:clamp(15px,3vw,52px);overflow-wrap:anywhere;letter-spacing:-.035em;line-height:1}
+footer .m .sep{color:var(--gris);font-weight:400}
+footer .insta{display:inline-flex;width:22px;height:22px;color:var(--gris)}
+footer .insta:hover{color:var(--encre)}
+footer .insta .ico{width:100%;height:100%}
 footer .m a:hover{color:var(--mix)}
 footer small{font-size:14px;color:var(--gris)}
 footer small a:hover{color:var(--encre)}
@@ -125,7 +127,7 @@ footer small a:hover{color:var(--encre)}
   .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ouverture .sous,.infos,.podcasts,.galerie{grid-template-columns:1fr}
   .studio h2,.studio .txt,.studio .photo,.wt .wt-img,.wt .txt{grid-column:1 / -1;grid-row:auto}
-  footer{grid-template-columns:1fr}
+  footer{grid-template-columns:1fr}footer .m{font-size:17px}footer .m .sep{display:none}footer .m .num{display:block;margin-top:4px}
 }
 @media (max-width:560px){.grille{grid-template-columns:1fr}.piste{grid-template-columns:120px 1fr}header nav a.option{display:none}header{height:70px}header .logo img{height:46px}header nav{gap:14px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.badge svg{animation:none}}
