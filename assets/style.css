@@ -6,7 +6,7 @@
   color-scheme:light;
 }
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{overflow-x:clip;scroll-padding-top:84px}
+html{overflow-x:clip;scroll-padding-top:96px}
 body{overflow-x:clip;background:var(--blanc);color:var(--encre);font-family:var(--f);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
@@ -17,8 +17,8 @@ img{max-width:100%;display:block}
 .lien{border-bottom:1px solid currentColor;font-weight:500}
 .lien:hover{color:var(--mix)}
 
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;height:68px;border-bottom:1px solid var(--filet)}
-header .logo img{height:38px;width:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;height:80px;border-bottom:1px solid var(--filet)}
+header .logo img{height:54px;width:auto}
 header nav{display:flex;gap:clamp(14px,2.4vw,32px);font-size:15px;font-weight:500}
 header nav a{padding:6px 0;border-bottom:2px solid transparent}
 header nav a:hover{border-bottom-color:var(--encre)}
@@ -80,11 +80,14 @@ header nav a:hover{border-bottom-color:var(--encre)}
 .studio li{display:flex;align-items:center;gap:10px}
 .wt{padding-bottom:clamp(60px,10vh,120px)}
 .wt .wt-img{grid-column:1 / span 7}
+.wt .wt-img img,.studio .photo{width:100%;height:auto}
 .wt .txt{grid-column:9 / span 4;font-size:17px}
 .wt h2{font-size:clamp(26px,2.8vw,40px);margin-bottom:18px}
 
 footer{border-top:1px solid var(--filet);padding-top:48px;padding-bottom:72px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-footer .m{grid-column:1 / -1;font-weight:800;font-stretch:125%;font-size:clamp(19px,5.6vw,92px);overflow-wrap:anywhere;letter-spacing:-.035em;line-height:1}
+footer .m{grid-column:1 / -1;font-weight:800;font-stretch:125%;font-size:clamp(15px,4.2vw,76px);overflow-wrap:anywhere;letter-spacing:-.035em;line-height:1}
+footer .m a{display:inline-flex;align-items:center;gap:.32em}
+footer .m .ico{width:.8em;height:.8em;flex:none}
 footer .m a:hover{color:var(--mix)}
 footer small{font-size:14px;color:var(--gris)}
 footer small a:hover{color:var(--encre)}
@@ -124,5 +127,5 @@ footer small a:hover{color:var(--encre)}
   .studio h2,.studio .txt,.studio .photo,.wt .wt-img,.wt .txt{grid-column:1 / -1;grid-row:auto}
   footer{grid-template-columns:1fr}
 }
-@media (max-width:560px){.grille{grid-template-columns:1fr}.piste{grid-template-columns:120px 1fr}header nav a.option{display:none}header nav{gap:14px}}
+@media (max-width:560px){.grille{grid-template-columns:1fr}.piste{grid-template-columns:120px 1fr}header nav a.option{display:none}header{height:70px}header .logo img{height:46px}header nav{gap:14px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.badge svg{animation:none}}
